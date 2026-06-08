@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+config.yaml
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/

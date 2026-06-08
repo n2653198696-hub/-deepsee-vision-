@@ -1,0 +1,18 @@
+# deepsee-vision 配置
+# 复制此文件为 config.yaml 并填入你的配置
+
+deepseek:
+  api_key: "sk-your-deepseek-api-key-here"
+  base_url: "https://api.deepseek.com"
+  # 可用模型: deepseek-chat, deepseek-reasoner
+  model: "deepseek-chat"
+  temperature: 0.7
+  max_tokens: 4096
+
+mineru:
+  # cpu / cuda — 根据你的硬件选择
+  device: "cpu"
+  # OCR 语言: ch (中文), en (英文), ch,en (中英混合)
+  lang: "ch,en"
+  # OCR 最小置信度 (0-1)，低于此值的识别结果将被过滤
+  min_confidence: 0.5
